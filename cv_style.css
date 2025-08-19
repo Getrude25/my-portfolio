@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  margin: 0;
+  color: #333;
+}
+
+.cv-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.cv-photo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #007bff;
+}
+
+.cv-header-text h1 {
+  margin: 0;
+  color: #007bff;
+}
+
+.cv-header-text p {
+  margin: 3px 0;
+}
+
+/* Sections */
+.cv-section {
+  margin-bottom: 1.5rem;
+}
+
+.cv-section h2 {
+  color: #007bff;
+  margin-bottom: 0.5rem;
+}
+
+/* Skills */
+.cv-skills {
+  list-style: none;
+  padding: 0;
+}
+
+.cv-skills li {
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 5px;
+}
+
+.skill-level {
+  display: block;
+  height: 12px;
+  background: #007bff;
+  border-radius: 5px;
+  margin-top: 3px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid #007bff;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cv-photo img {
+    margin-bottom: 1rem;
+  }
+}
